@@ -1,33 +1,45 @@
-# Gradle
-.gradle/
+# 构建产物
 build/
-out/
+*/build/
+# CMake / NDK 中间文件（原生声码器）
+.cxx/
+*/.cxx/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+release/
 
-# Java
-*.class
-*.jar
-*.war
+# 本机配置与签名（绝不进仓库）
+local.properties
+*.keystore
+*.jks
+*.p12
+signing.properties
+key.properties
 
-# IntelliJ IDEA
+# 模型权重（用户自备，不进仓库）
+model_assets/
+*.onnx
+*.data
+*.refbin
+*.pth
+*.ckpt
+*.pt
+*.safetensors
+*.index
+
+# IDE / 系统
 .idea/
 *.iml
-*.iws
-*.ipr
-
-# Eclipse
-.classpath
-.project
-.settings/
-bin/
-
-# VS Code
 .vscode/
-
-# Minecraft / Fabric / Forge
-run/
-logs/
-
-# OS
+captures/
+*.log
 .DS_Store
 Thumbs.db
-Desktop.ini
+qnntest/src/main/assets/tier/
+
+# 传音协议单测缓存（kotlinc 输出、Concentus jar）
+tools/linktest/.cache/
+# 电脑端：构建时下载的 VB-CABLE 官方包、复制进来的共享源码
+desktop/resources/windows/vbcable/*.zip

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sc_export_logs">Xuất nhật ký</string>
+    <string name="sc_export_logs_long">Xuất nhật ký</string>
+    <string name="sc_safe_mode">Chế độ an toàn</string>
+    <string name="sc_safe_mode_long">Chế độ an toàn</string>
+</resources>

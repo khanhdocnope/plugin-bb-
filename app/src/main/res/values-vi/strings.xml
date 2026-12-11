@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="share_label">Nhập vào MicMask</string>
+    <string name="qq_watch_desc">Khi nhấn giữ nút "Nói" trong QQ, tự động phát giọng đã biến đổi ra loa để micro QQ thu và gửi đi. Chỉ kích hoạt khi phát hiện giao diện ghi âm của QQ, không đọc nội dung trò chuyện.</string>
+</resources>
